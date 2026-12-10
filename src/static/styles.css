@@ -74,6 +74,41 @@ section h3 {
   margin-bottom: 8px;
 }
 
+.participant-list {
+  list-style: none;
+  padding: 0;
+}
+
+.participant-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 4px;
+}
+
+.participant-remove {
+  flex: 0 0 auto;
+  padding: 0 8px;
+  background-color: transparent;
+  color: #c62828;
+}
+
+.participant-remove svg {
+  display: block;
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2;
+}
+
+.participant-remove:hover {
+  background-color: #ffebee;
+}
+
 .form-group {
   margin-bottom: 15px;
 }
